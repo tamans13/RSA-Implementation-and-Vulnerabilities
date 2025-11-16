@@ -1,0 +1,7 @@
+pycryptodome==3.19.0
+sympy==1.12
+gmpy2==2.1.5
+numpy==1.26.2
+matplotlib==3.8.2
+pytest==7.4.3
+
